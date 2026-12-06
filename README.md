@@ -13,6 +13,12 @@ A comprehensive open-source smart medical assistant designed to improve patient 
 
 ---
 
+## 🕹️ Project Simulation
+Click on the link below to access the simulation of the project on Wokwi:
+[Click here for the Wokwi Simulation!](https://wokwi.com/projects/478544976073801729)
+
+---
+
 ## 📦 Getting Started
 
 ### Prerequisites
