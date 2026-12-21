@@ -29,7 +29,7 @@ bool oledFound = false;
 // 3 = Three warnings (5, 3, 1 minutes)
 
 const int EXPERIMENT_CONDITION = 1; ///////////////////////////////////////////////////////////////////////////////////////
-const int REMINDER_MINS_LENGTH = 1;
+const int REMINDER_MINS_LENGTH = 7;
 
 const unsigned long REMINDER_INTERVAL_MS =
   (unsigned long)REMINDER_MINS_LENGTH * 60UL * 1000UL;
