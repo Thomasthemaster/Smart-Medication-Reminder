@@ -24,7 +24,29 @@ Click on the link below to access the simulation of the project on Wokwi:
 ### Prerequisites
 List the hardware tools and software IDEs needed to get started:
 * Arduino IDE (v2.0 or higher)
-* [List components like: RTC Module, Buzzer, LCD Display, etc.]
+* Materials listed below:
+
+-Arduino Uno (microcontroller): Operating voltage: 5 V; recommended input voltage: 7–12 V; maximum current per I/O pin: 20 mA. [1]
+
+-DS1307 RTC module (timekeeping): Typically powered at 5 V; RTC chip active current: approximately 1.5 mA. [2]
+
+-Power MB V2 with 9 V battery (power source): Battery voltage: 9 V nominal. Output voltage, maximum current, and power depend on the power module's specifications.
+
+-Passive buzzer (alert): Will be powered by 5V directly.
+
+-LEDs (visual alerts): Typical forward voltage: approximately 2–3.3 V; operating current: approximately 5–20 mA per LED, with an appropriate current-limiting resistor.
+
+-Breadboard: No independent operating voltage, current, or power rating for the assembled circuit; follow the breadboard manufacturer's limits.
+
+-Vibration motor (alert): Will be powered on 5V.
+
+-LCD/OLED display: Powered on 5V.
+
+-Jumper wires: No independent operating voltage or power rating; current capacity depends on wire thickness and connections.
+
+-M&Ms or other candy (demonstration): Not an electrical component; electrical specifications do not apply. Candy will be used only as a demonstration prop.
+
+-Independent reference clock: Battery-powered or USB-powered, depending on the device; electrical specifications depend on the model.
 
 ### Installation & Setup
 1. Clone this repository to your local machine.
