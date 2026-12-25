@@ -18,7 +18,7 @@ Click on the link below to access the simulation of the project on Wokwi:
 [Click here for the Wokwi Simulation!](https://wokwi.com/projects/478544976073801729)
 
 ## 🔌 Wiring Diagram
-[Wiring Diagram](hardware/Wiring_Diagram.png)(hardware/Wiring_Diagram.png)
+[![Wiring Diagram](hardware/Wiring_Diagram.png)](hardware/Wiring_Diagram.png)
 
 ---
 
