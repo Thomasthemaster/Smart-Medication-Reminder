@@ -20,6 +20,9 @@ Click on the link below to access the simulation of the project on Wokwi:
 ## 🔌 Wiring Diagram
 [![Wiring Diagram](hardware/Wiring_Diagram.png)](hardware/Wiring_Diagram.png)
 
+## 🖼️ Project Photo
+[![Project Photo](hardware/Smart_Medication_Reminder_Image.jpg)](hardware/Smart_Medication_Reminder_Image.jpg)
+
 ---
 
 ## 📦 Getting Started
